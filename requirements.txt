@@ -1,0 +1,13 @@
+numpy
+scipy
+soundfile
+torch
+openai-whisper
+fastapi
+uvicorn
+groq
+webrtcvad
+twilio
+librosa
+python-dotenv
+kokoro
